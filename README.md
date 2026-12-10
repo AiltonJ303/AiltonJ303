@@ -1,62 +1,46 @@
-# 👋 Hi, I'm Ailton Jose Dos Santos Junior
+👋 Hi, I'm Ailton José dos Santos Junior
 
-🎯 Business Intelligence & Data Analyst  
-📊 SQL • Python • Power BI  
-🚀 Turning data into strategic business decisions  
+🎯 Data & BI Analyst 📊 Power BI • DAX • Power Query • ETL • SQL • Python 🚀 Turning messy spreadsheets into reliable dashboards people actually use to make decisions
 
----
+🧠 About Me
 
-## 🧠 About Me
-
-I specialize in transforming raw data into actionable insights through structured analytics pipelines.  
+I build Business Intelligence solutions from start to finish: understanding the business rules, then building the ETL, the data model, the DAX measures and the automation.
 
 My projects combine:
 
-- SQL for data extraction and modeling  
-- Python for data processing and validation  
-- Power BI for executive dashboards and storytelling  
+Power Query (M) for ETL: cleaning, unpivoting and standardizing real-world spreadsheets
+Star schema modeling with surrogate keys, so no row disappears on the way
+DAX for KPIs, year-over-year comparisons and dynamic tooltips
+Power Automate to turn deadlines into automatic alerts
+SQL and Python for data extraction, processing and validation
 
-I focus on business-driven analytics and real-world problem solving.
+One thing I bring to every project: in BI, the dangerous error isn't the one you see on screen. It's the row that disappears without warning. That's why I always reconcile my numbers against the source.
 
----
+📌 Featured Projects
+Project	What it shows	Stack
+🌾 Rural Land Tax Analytics · ITR & CCIR	11 years of rural property tax data rebuilt as a star schema, reconciled to the cent, with a weekly deadline alert	Power BI · Power Query · DAX · Power Automate
+🛒 Marketplace Analytics · GlobalShop	End-to-end pipeline transforming marketplace data into executive insights	SQL · Python · Power BI
+☁️ Cloud with AWS	Hands-on EC2 lab: SSH access, Linux monitoring and instance management	AWS · Linux
 
-## 📌 Featured Project
+Projects built on real business data use fictitious datasets with the same structure as the original. Values and sensitive data are never published.
 
-🔹 **Marketplace Analytics – End-to-End BI Project**  
-Complete analytics pipeline transforming marketplace data into executive insights using SQL, Python and Power BI.
+🛠 Tech Stack
 
-👉 Repository:  
-https://github.com/AiltonJ303/globalshop-ecommerce-analytics
+Mostrar imagem Mostrar imagem Mostrar imagem Mostrar imagem Mostrar imagem Mostrar imagem Mostrar imagem Mostrar imagem Mostrar imagem
 
----
+🎓 Education
+Systems Analysis and Development · UNA (in progress)
+Google Data Analytics Professional Certificate
+📊 GitHub Stats
 
-## 🛠 Tech Stack
+Mostrar imagem Mostrar imagem
 
-![SQL](https://img.shields.io/badge/SQL-1f6feb?style=for-the-badge&logo=postgresql&logoColor=white)
-![Python](https://img.shields.io/badge/Python-1f6feb?style=for-the-badge&logo=python&logoColor=white)
-![Power%20BI](https://img.shields.io/badge/Power%20BI-1f6feb?style=for-the-badge&logo=powerbi&logoColor=white)
-![DAX](https://img.shields.io/badge/DAX-1f6feb?style=for-the-badge&logo=microsoft&logoColor=white)
-![Git](https://img.shields.io/badge/Git-1f6feb?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-1f6feb?style=for-the-badge&logo=github&logoColor=white)
+🔥 GitHub Streak
 
----
+Mostrar imagem
 
-## 📊 GitHub Stats
+📫 Connect With Me
 
-<div align="center">
-  <img height="170em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=AiltonJ303&theme=github_dark" />
-  <img height="170em" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=AiltonJ303&theme=github_dark" />
-</div>
+🔗 LinkedIn: https://www.linkedin.com/in/ailton-jose-b830732b3/
 
----
-
-## 🔥 GitHub Streak
-
-![GitHub Streak](https://streak-stats.demolab.com?user=AiltonJ303&theme=github-dark)
-
-## 📫 Connect With Me
-
-🔗 LinkedIn:  
-https://www.linkedin.com/in/ailton-jose-b830732b3/
-
-📍 Brazil
+📍 Brazil 🇧🇷 → Lisbon, Portugal 🇵🇹
