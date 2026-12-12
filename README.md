@@ -15,7 +15,9 @@
 
 ---
 
-## 🌾 Featured project · Rural Land Tax Analytics (ITR & CCIR)
+## ⭐ Featured projects
+
+### 🌾 Rural Land Tax Analytics (ITR & CCIR)
 
 <a href="https://github.com/AiltonJ303/itr-ccir-power-bi">
   <img src="https://raw.githubusercontent.com/AiltonJ303/itr-ccir-power-bi/main/images/03_itr_kpis.png" alt="ITR & CCIR Power BI report" width="100%"/>
@@ -24,6 +26,16 @@
 End-to-end Power BI solution for two Brazilian rural land taxes: **11 years of data** that lived in spreadsheets became a **star schema** with surrogate keys, **13 Power Query** queries, **52 DAX measures** and a **Power Automate** alert that emails only the unpaid properties. Totals reconciled with the source **to the cent**, year by year.
 
 👉 **[See the project](https://github.com/AiltonJ303/itr-ccir-power-bi)**
+
+### 🏙️ Property Tax Analytics (IPTU)
+
+<a href="https://github.com/AiltonJ303/iptu-power-bi">
+  <img src="https://raw.githubusercontent.com/AiltonJ303/iptu-power-bi/main/images/02_financial_overview.png" alt="IPTU Power BI report" width="100%"/>
+</a>
+
+Power BI solution for the municipal property tax of **355 properties** and **10 years of history** (2017–2026), plus the federal occupancy fee. A spreadsheet that grew sideways every year became a **star schema** fed by a **pattern-based Power Query ETL** (each new year loads with no code change), **81 DAX measures** that split company-paid from tenant-paid taxes **matching the source to the cent**, and a **Power Automate** alert for tax slips not paid yet.
+
+👉 **[See the project](https://github.com/AiltonJ303/iptu-power-bi)**
 
 ---
 
@@ -41,6 +53,7 @@ End-to-end Power BI solution for two Brazilian rural land taxes: **11 years of d
 - **Business first.** I understand what each column really means before writing any code.
 - **No silent errors.** The dangerous error isn't the one on screen, it's the row that disappears without warning. I always reconcile my numbers against the source.
 - **Built to last.** Dynamic year columns, automations that warn when they break, and documentation for whoever comes next.
+- **Tested with dirty data.** I rebuild the source with fictitious data that keeps the real defects, so the ETL is proven before anyone sees a number.
 
 ---
 
@@ -56,7 +69,7 @@ End-to-end Power BI solution for two Brazilian rural land taxes: **11 years of d
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-**Education:** Systems Analysis and Development · UNA (in progress) · Google Data Analytics Professional Certificate
+**Education:** Systems Analysis and Development · UNA (2026) · Google Data Analytics Professional Certificate
 
 ---
 
